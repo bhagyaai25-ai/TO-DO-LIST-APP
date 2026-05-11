@@ -1,0 +1,33 @@
+task=[]
+print("____TO-DO LIST APP____")
+print("1.add task")
+print("2.view task")
+print("3.delete task")
+print("4.exit")
+choice=int(input("enter your choice: "))
+if choice==1:
+    task.append(input("enter yiur task: "))
+    print(task)
+elif choice==2:
+    if len(task)==0:
+        print("no task is avalable")
+    else:
+        print("\n your tass: ")
+        for i in range(len(task)):
+            print(i+1,".",tasks[i])
+elif choice==3:
+    if len(task)==0:
+        print("the task is not avalable")
+    else:
+        for i in range(len(tasks)):
+            print(i+1,".",task[i])
+        delete=int(input("enter the task number to delete: "))
+        if delete<=len(task):
+            remove=task.pop(delete-1)
+            print(removed, "deleted successfully")
+        else:
+            print("invalid input")
+elif choice==4:
+    print("program ended")
+else:
+    print("invalid input")
